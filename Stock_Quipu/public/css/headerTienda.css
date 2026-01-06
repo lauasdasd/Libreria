@@ -1,0 +1,453 @@
+/* === General === */
+body {
+  font-family: 'Montserrat', sans-serif !important;
+  margin: 0;
+  background-color: #ececde !important;
+  padding-top: 180px !important;
+}
+
+header {
+  position: fixed;
+  top: 0 !important;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+  background-color: #fff; /* o el color que quieras */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+
+
+/* === Logo === */
+header .logo img {
+  height: 55px;
+  transition: transform 0.2s ease;
+  margin-right: 15px;
+}
+
+header .logo img:hover {
+  transform: scale(1.05);
+}
+/* Botones generales */
+.btn-outline-custom {
+  color: #343104;
+  border: 1px solid #FF9934;
+  transition: all 0.2s ease-in-out;
+  font-size: 1rem;
+  padding: 6px 10px;
+}
+
+/* Hover */
+.btn-outline-custom:hover {
+  background-color: #FF9934;
+  color: #343104;
+}
+
+/* Iconos dentro de los botones */
+.btn-outline-custom i {
+  color: inherit;
+  font-size: 1.1rem;
+}
+
+/* Iconos cuando el usuario está logueado */
+.logueado i {
+  color: #FF9934;
+}
+
+/* Badge del carrito */
+#cart-count {
+  font-size: 0.75rem;
+  padding: 0.35em 0.5em;
+  border-radius: 50%;
+  background-color: #FFFF67 !important;
+  color: #343104 !important;
+  border: 1px solid #FF9934;
+}
+
+/* Hover efecto suave */
+.btn-outline-custom:focus,
+.btn-outline-custom:active,
+.btn-outline-custom:hover {
+  box-shadow: 0 0 0 0.15rem rgba(255, 153, 52, 0.3);
+}
+/* ====== CONTENEDOR GENERAL DEL HEADER ====== */
+.container-general {
+  background: url("../../media_quipu/libro_diario.png") ;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 0;
+  border-bottom: 3px solid rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+
+/* ====== CONTENEDOR INTERNO (Bootstrap .container) ====== */
+.container-general .container {
+    background: rgb(255 255 255);
+    border-radius: 15px;
+    padding: 10px 20px;
+    box-shadow: 0 3px 8px rgba(0.3, 0.3, 0.8, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* 🔹 importante para móviles */
+    gap: 10px;
+}
+
+/* ====== NUEVO ESTILO DE BUSCADOR ====== */
+form.d-flex {
+  position: relative;
+  flex-grow: 1;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+}
+
+form.d-flex input.form-control {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid #000;
+  border-radius: 0;
+  color: #000;
+  padding-left: 10px;
+  box-shadow: none;
+  transition: border-color 0.3s ease;
+  flex-grow: 1;
+}
+
+form.d-flex input.form-control::placeholder {
+  color: #555;
+  opacity: 0.7;
+}
+
+form.d-flex input.form-control:focus {
+  outline: none;
+  border-bottom-color: #0d6efd;
+}
+
+form.d-flex button.btn {
+  background: none;
+  border: none;
+  color: #000;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+form.d-flex button.btn:hover {
+  color: #0d6efd;
+}
+/* Contenedor principal flex */
+header .container > .logo,
+header .container > .buscador,
+header .container > .ms-3 {
+    display: flex;
+    align-items: center;
+}
+
+/* Hacemos que el buscador ocupe el espacio central */
+header .buscador {
+    flex-grow: 1;
+    margin-left: 20px; /* espacio entre logo y buscador */
+    margin-right: 20px; /* espacio entre buscador y botones */
+    justify-content: center;
+}
+
+/* Ajustar input para que ocupe todo el ancho del contenedor disponible */
+header .buscador form input {
+    width: 100%;
+}
+
+/* Botón de búsqueda */
+header .buscador form button {
+    background-color: #0d6efd;
+    color: #fff;
+    border: none;
+}
+
+/* Opcional: separar usuario y carrito un poco del buscador */
+header .ms-3 {
+    gap: 10px;
+}
+/* === Usuario y Carrito === */
+header .btn-outline-secondary,
+header .btn-outline-primary {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header .btn-outline-secondary:hover,
+header .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
+}
+
+#cart-count {
+  font-size: 0.75rem;
+  padding: 3px 6px;
+}
+/* Modificar el modal de usuario */
+#usuarioModal .modal-dialog {
+    max-width: 600px; /* ancho mayor que el default */
+    margin: 1.75rem auto; /* centrado vertical y horizontal */
+}
+
+#usuarioModal .modal-content {
+    border-radius: 0.5rem; /* bordes más redondeados */
+    padding: 1rem;
+}
+
+#usuarioModal .modal-body {
+    font-size: 1rem; /* un poco más grande */
+}
+
+#usuarioModal .btn-user-head a {
+    min-width: 120px; /* botones más cómodos */
+}
+
+/* === Dropdown usuario === */
+.dropdown-menu {
+  min-width: 250px;
+  padding: 10px;
+}
+
+.dropdown-menu li {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.dropdown-menu li strong {
+  color: #0d6efd;
+}
+
+.dropdown-menu a.dropdown-item {
+  font-weight: 500;
+}
+
+.dropdown-menu a.dropdown-item:hover {
+  background-color: #f1f1f1;
+}
+
+/* === Menú Mobile (Offcanvas) === */
+.offcanvas {
+  background-color: #fff;
+}
+
+.offcanvas .offcanvas-title {
+  font-weight: 600;
+}
+
+.offcanvas a {
+  color: #333;
+  text-decoration: none;
+  font-size: 1.05rem;
+  padding: 8px 0;
+  display: block;
+  border-bottom: 1px solid #eee;
+  transition: color 0.2s;
+}
+
+.offcanvas a:hover {
+  color: #0d6efd;
+}
+
+/* ====== NAV SECUNDARIO ====== */
+.nav-secundaria {
+  background-color: #fff;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-secundaria .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+
+.nav-secundaria .nav-item {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  position: relative;
+  transition: color 0.2s ease;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav-secundaria .nav-item:last-child {
+  border-right: none;
+}
+
+.nav-secundaria .nav-item:hover {
+  color: #0d6efd;
+}
+
+.nav-secundaria .nav-item::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #0d6efd;
+  transition: width 0.3s ease;
+}
+
+.nav-secundaria .nav-item:hover::after {
+  width: 100%;
+}
+
+.container.py-2{
+    max-width: none;
+}
+/* Contenedor de resultados de búsqueda */
+.resultados-busqueda {
+    position: absolute;
+    top: calc(100% + 5px); /* un pequeño espacio debajo del input */
+    left: 0;
+    width: 100%;
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1050;
+    display: none;
+}
+
+
+/* Items individuales de resultados */
+.resultados-busqueda .list-group-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+}
+
+.resultados-busqueda .list-group-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 0.25rem;
+}
+
+.resultados-busqueda .list-group-item:hover {
+    background-color: #f8f9fa;
+}
+/* Contenedor de los items con scroll */
+#cart-items {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 10px 0;
+}
+
+/* Cada item del carrito: flex con alineación uniforme */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 5px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Imagen del artículo: tamaño fijo */
+.cart-item .item-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+/* Contenedor de info: ocupa todo el espacio disponible */
+.cart-item .item-info {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between; /* espacia nombre, precio y controles */
+    gap: 10px;
+}
+
+/* Nombre del artículo */
+.cart-item .item-name {
+    flex-basis: 40%; /* ocupa 40% del espacio */
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Precio del artículo */
+.cart-item .item-precio {
+    flex-basis: 20%; /* ocupa 20% del espacio */
+    text-align: right;
+    font-weight: 600;
+}
+
+/* Controles de cantidad */
+.item-controls {
+    flex-basis: 30%; /* ocupa 30% del espacio */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+/* Cantidad */
+.item-controls .item-quantity {
+    min-width: 25px;
+    text-align: center;
+}
+
+/* Botón eliminar fijo a la derecha */
+.remove-item {
+    flex-basis: 10%;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+  header .logo img {
+    height: 45px;
+  }
+
+  body {
+    padding-top: 80px !important; /* elimina el espacio extra en móvil */
+  }
+
+  form.d-flex {
+    width: 100%;
+    max-width: none;
+    margin-top: 10px;
+  }
+
+  .ms-3.d-flex.align-items-center.gap-3 {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+}
+/* Opcional: para centrarlo verticalmente exacto */
+@media (min-width: 576px) {
+    #usuarioModal .modal-dialog {
+        display: flex;
+        align-items: center;
+        min-height: calc(100vh - 1rem);
+    }
+}

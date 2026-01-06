@@ -1,0 +1,208 @@
+body {
+    background-color: #EDEEDC;
+    font-family: 'Roboto', sans-serif;
+    color: #333300;
+}
+
+/* === ENCABEZADO === */
+h2 {
+    font-weight: 600;
+    color: #333300;
+}
+
+.back-icon {
+    color: #398F52;
+    font-size: 1.8rem;
+    margin-right: 8px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.back-icon:hover {
+    color: #FF9934;
+}
+button:disabled {
+    background-color: #d3d3d3;
+    color: #a0a0a0;
+    cursor: not-allowed;
+}
+.botones-fc button {
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s 
+ease;
+}
+
+.btn-mercadopago {
+    background-color: #e3db00;
+    color: rgb(0, 7, 203);
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.btn-mercadopago:hover {
+    background-color: #b9b300;
+}
+
+.btn-mercadopago img {
+    height: 20px;
+}
+/* === TARJETAS === */
+.card {
+    border-radius: 12px;
+    border: 2px solid #398F52;
+    background-color: #fff;
+    transition: all 0.25s ease;
+}
+
+/* Títulos de las tarjetas */
+.card-title {
+    padding: 30px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #398F52;
+    display: flex;
+    align-items: center;
+}
+.card-title.mb-3{
+    margin-bottom: 0px !important;
+}
+.custom-icon {
+    color: #FF9934;
+    font-size: 1.5rem;
+    margin-right: 8px;
+}
+
+/* === LISTA DE PRODUCTOS === */
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.carrito-item {
+    background-color: #f9f9f9;
+    border-left: 5px solid #398F52;
+    border-radius: 8px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+
+.carrito-item:hover {
+    background-color: #f0f0e6;
+}
+.finalizar-titulo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+}
+.carrito-nombre {
+    font-weight: 600;
+    color: #333300;
+    margin-bottom: 4px;
+}
+
+.carrito-cantidad {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.carrito-precio {
+    font-weight: 600;
+    color: #398F52;
+    align-self: flex-end;
+}
+
+/* === TOTAL === */
+#total-compra {
+    color: #398F52;
+    font-weight: 700;
+}
+
+/* === FORMULARIO === */
+.form-label {
+    font-weight: 500;
+}
+
+.form-control {
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #398F52;
+    box-shadow: 0 0 0 0.15rem rgba(57,143,82,0.25);
+}
+
+/* === BOTONES === */
+.mercadopago-button--yellow-blue-light{
+    width: 100%;
+}
+.btn-success {
+    background-color: #398F52;
+    border-color: #398F52;
+    font-weight: 500;
+}
+
+.btn-success:hover {
+    background-color: #2e7341;
+    border-color: #2e7341;
+}
+
+.btn-info {
+    background-color: #FF9934;
+    border-color: #FF9934;
+    font-weight: 500;
+}
+
+.btn-info:hover {
+    background-color: #e58222;
+    border-color: #e58222;
+}
+
+.btn-check:focus + .btn,
+.btn:focus {
+    box-shadow: 0 0 0 0.15rem rgba(57,143,82,0.35);
+}
+
+/* === CHECKBOX === */
+.form-check-label a {
+    color: #398F52;
+    text-decoration: none;
+}
+
+.form-check-label a:hover {
+    color: #FF9934;
+    text-decoration: underline;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 991px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .card-resumen,
+    .card-datos {
+        height: auto;
+    }
+}

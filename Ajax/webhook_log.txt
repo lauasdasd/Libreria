@@ -1,0 +1,993 @@
+2025-05-29 03:06:02 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692663"},"date_created":"2025-05-29T01:05:19Z","id":121648936869,"live_mode":false,"type":"payment","user_id":"378702590"}
+2025-05-29 03:09:40 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692691"},"date_created":"2025-05-29T01:08:56Z","id":121649016881,"live_mode":false,"type":"payment","user_id":"378702590"}
+ERROR al guardar venta: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'idcliente' cannot be null
+2025-05-29 03:09:43 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692691"},"date_created":"2025-05-29T01:08:56Z","id":121648999397,"live_mode":false,"type":"payment","user_id":"378702590"}
+ERROR al guardar venta: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'idcliente' cannot be null
+2025-05-29 03:26:51 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692691"},"date_created":"2025-05-29T01:08:56Z","id":121721685360,"live_mode":false,"type":"payment","user_id":"378702590"}
+ERROR al guardar venta: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'idcliente' cannot be null
+2025-05-29 03:28:14 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336698105"},"date_created":"2025-05-29T01:27:30Z","id":121649401501,"live_mode":false,"type":"payment","user_id":"378702590"}
+2025-05-29 03:35:42 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692897"},"date_created":"2025-05-29T01:34:58Z","id":121721865896,"live_mode":false,"type":"payment","user_id":"378702590"}
+2025-05-29 03:42:10 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692931"},"date_created":"2025-05-29T01:41:26Z","id":121649703433,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+2025-05-29 03:46:42 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336698273"},"date_created":"2025-05-29T01:45:58Z","id":121722122580,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+2025-05-29 03:48:44 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336698297"},"date_created":"2025-05-29T01:48:00Z","id":121649890765,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+2025-05-29 04:02:08 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336692691"},"date_created":"2025-05-29T01:08:56Z","id":121722461662,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+)
+
+2025-05-29 04:53:12 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336698715"},"date_created":"2025-05-29T02:52:27Z","id":121651234753,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-29 04:58:43 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336700047"},"date_created":"2025-05-29T02:57:59Z","id":121723640006,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-29 05:01:03 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336700083"},"date_created":"2025-05-29T03:00:19Z","id":121723666554,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-29 06:01:02 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336705985"},"date_created":"2025-05-29T04:00:17Z","id":121724562236,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 104
+                    [nombre] => Crear Valor ¡Esa es la cuesetion!
+                    [precio] => 1500
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 04:04:40 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336768709"},"date_created":"2025-05-30T02:03:54Z","id":121675321665,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 36897543
+    [direccion] => miami
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lionel Andres Messi
+    [email] => MessiLionel@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 04:16:14 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336766873"},"date_created":"2025-05-30T01:55:35Z","id":121747953600,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 04:22:19 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336768669"},"date_created":"2025-05-30T02:01:25Z","id":121675670479,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 36897542
+    [direccion] => miami
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lionel Messi
+    [email] => MessiLion@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 04:27:23 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336766625"},"date_created":"2025-05-30T01:32:14Z","id":121748238774,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 45032214
+    [direccion] => aragon1798
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 104
+                    [nombre] => Crear Valor ¡Esa es la cuesetion!
+                    [precio] => 1500
+                )
+
+        )
+
+    [telefono] => 3644658989
+    [nombre] => Juan Ramirez
+    [email] => juanRamirez@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 04:38:04 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336768909"},"date_created":"2025-05-30T02:37:18Z","id":121675947817,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => 7 Entre 4 Y 6
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 03644657649
+    [nombre] => Lautaro Exequiel
+    [email] => lautaroev2015@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 05:02:03 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336769021"},"date_created":"2025-05-30T03:01:17Z","id":121676339897,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => 7 Entre 4 Y 6
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 118
+                    [nombre] => Aprenda y gane dinero en la bolsa argentina
+                    [precio] => 3050
+                )
+
+        )
+
+    [telefono] => 03644657649
+    [nombre] => Lautaro Exequiel
+    [email] => lautaroev2015@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 14:59:52 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1323546684"},"date_created":"2025-05-30T12:59:07Z","id":121683116077,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 66666666
+    [direccion] => Por ahi
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 104
+                    [nombre] => Crear Valor ¡Esa es la cuesetion!
+                    [precio] => 1500
+                )
+
+        )
+
+    [telefono] => 03644666666
+    [nombre] => Jese
+    [email] => jese@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-30 16:51:01 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336788197"},"date_created":"2025-05-30T14:50:15Z","id":121685179171,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => URQUIZA 629
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 104
+                    [nombre] => Crear Valor ¡Esa es la cuesetion!
+                    [precio] => 1500
+                )
+
+        )
+
+    [telefono] => 03644657649
+    [nombre] => Lautaro Exequiel
+    [email] => lautaroev2015@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-31 14:38:53 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336834487"},"date_created":"2025-05-31T12:38:05Z","id":121782141664,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => 7 Entre 4 Y 6
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 105
+                    [nombre] => Caja de herramienta para la tesis
+                    [precio] => 5800
+                )
+
+        )
+
+    [telefono] => 03644657649
+    [nombre] => Lautaro Exequiel
+    [email] => lautaroev2015@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-31 14:50:23 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336834505"},"date_created":"2025-05-31T12:49:35Z","id":121782313930,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 107
+                    [nombre] => Cuadernos Profesionales N°129 - Gobierno Corporativo y Compliance
+                    [precio] => 1800
+                )
+
+            [1] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 112
+                    [nombre] => Samsung S23
+                    [precio] => 1500000
+                )
+
+        )
+
+    [telefono] => 3644364436
+    [nombre] => Eze
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-31 15:29:21 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336834645"},"date_created":"2025-05-31T13:28:34Z","id":121782945786,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615444
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 4
+                    [id] => 114
+                    [nombre] => Cuaderno Universitario - Actuacion Judicial
+                    [precio] => 1800
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => tevez
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-05-31 17:08:00 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336835081"},"date_created":"2025-05-31T15:07:12Z","id":121712159425,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615444
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 115
+                    [nombre] => Cuadernos Profesionales N°121 - El impacto tecnologico en las pericias contables
+                    [precio] => 1800
+                    [stock] => 2
+                )
+
+            [1] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 111
+                    [nombre] => Iphone 16
+                    [precio] => 2000000
+                    [stock] => 10
+                )
+
+            [2] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 138
+                    [nombre] => Camaras de Vigilancia
+                    [precio] => 35000
+                    [stock] => 10
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => tevez
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 00:54:24 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336840541"},"date_created":"2025-05-31T22:53:36Z","id":121723811669,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 113
+                    [nombre] => Cuadernos Profesionales N°85 - Informe final y distribucion de fondos
+                    [precio] => 3000
+                    [stock] => 2
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 01:11:12 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336840517"},"date_created":"2025-05-31T22:51:19Z","id":121724243585,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 105
+                    [nombre] => Caja de herramienta para la tesis
+                    [precio] => 5800
+                    [stock] => 3
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 01:31:49 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336840711"},"date_created":"2025-05-31T23:31:01Z","id":121724897131,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 105
+                    [nombre] => Caja de herramienta para la tesis
+                    [precio] => 5800
+                    [stock] => 2
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 01:34:22 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336840725"},"date_created":"2025-05-31T23:33:34Z","id":121797680280,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 110
+                    [nombre] => El Perito Judicial 2da Edicion
+                    [precio] => 4000
+                    [stock] => 2
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 01:35:55 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1336840751"},"date_created":"2025-05-31T23:35:07Z","id":121797683532,"live_mode":false,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43437698
+    [direccion] => Calle 7 entre 4 y 6 Barrio Lamadrid
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 105
+                    [nombre] => Caja de herramienta para la tesis
+                    [precio] => 5800
+                    [stock] => 1
+                )
+
+        )
+
+    [telefono] => 3644657649
+    [nombre] => Lautaro Varga Acosta
+    [email] => Lautaroevfac@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 03:14:36 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"113494398952"},"date_created":"2025-06-01T01:13:48Z","id":121727572163,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 1
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-01 03:22:19 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"1323539460"},"date_created":"2025-05-29T18:19:06Z","id":121727753981,"live_mode":false,"type":"payment","user_id":"378702590"}
+2025-06-07 16:37:38 - Payload recibido: 
+2025-06-14 16:22:20 - Payload recibido: 
+2025-06-14 16:24:03 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"114620316471"},"date_created":"2025-06-14T14:22:56Z","id":122094339661,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 5
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-16 18:34:57 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"114864826063"},"date_created":"2025-06-16T21:34:55Z","id":122154208231,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615411
+    [direccion] => Miami
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 4
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Messi
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-16 23:35:55 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"114851001605"},"date_created":"2025-06-16T19:29:53Z","id":122236330256,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615413
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 4
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías Nahuel Cordeiro
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-18 16:38:20 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"113159329174"},"date_created":"2025-05-29T03:51:59Z","id":122202099967,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-06-18 20:12:49 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"113017891637"},"date_created":"2025-06-01T00:13:17Z","id":122282807282,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 1
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-18 20:17:35 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"113018345225"},"date_created":"2025-06-01T00:17:17Z","id":122207664995,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 1
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-18 23:08:53 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"113494398952"},"date_created":"2025-06-01T01:13:48Z","id":122211452025,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 1
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => jeremiascordeiro16@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-20 22:58:08 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"115860327370"},"date_created":"2025-06-21T01:58:06Z","id":122339611072,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 44186263 
+    [direccion] => Calle 10 e 5 y 3 monseñor de carlos
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 139
+                    [nombre] => LIBRO PRUEBA
+                    [precio] => 1
+                    [stock] => 2
+                )
+
+        )
+
+    [telefono] => 03644689781
+    [nombre] => Brian
+    [email] => brianmerelb@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-21 10:52:05 - Payload recibido: 
+2025-06-21 11:01:07 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"115401053783"},"date_created":"2025-06-21T14:01:05Z","id":122348325974,"live_mode":true,"type":"payment","user_id":"1988955144"}
+METADATA: stdClass Object
+(
+    [num_documento] => 12345678
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 5
+                    [id] => 140
+                    [nombre] => Celu Prueba
+                    [precio] => 1
+                    [stock] => 5
+                )
+
+        )
+
+    [telefono] => 3644121212
+    [nombre] => juancito
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-06-25 08:37:30 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114249922652"},"date_created":"2025-06-07T12:38:52Z","id":122367734035,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-06-25 08:49:22 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114250800824"},"date_created":"2025-06-07T12:49:09Z","id":122443952760,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-06-25 09:08:17 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"113775223275"},"date_created":"2025-06-07T13:05:17Z","id":122368153411,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-06-25 10:28:37 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114261688646"},"date_created":"2025-06-07T14:28:01Z","id":122369424743,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-07-02 10:21:35 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114620316471"},"date_created":"2025-06-14T14:22:56Z","id":122629455666,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-07-04 15:30:41 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114851001605"},"date_created":"2025-06-16T19:29:53Z","id":122693804496,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-07-04 17:32:08 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"114864826063"},"date_created":"2025-06-16T21:34:55Z","id":122697395610,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-07-08 21:57:55 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"115860327370"},"date_created":"2025-06-21T01:58:06Z","id":122821757664,"live_mode":true,"type":"payment","user_id":"378702590"}
+2025-07-09 10:01:31 - Payload recibido: {"action":"payment.updated","api_version":"v1","data":{"id":"115401053783"},"date_created":"2025-06-21T14:01:05Z","id":122753916419,"live_mode":true,"type":"payment","user_id":"1988955144"}
+METADATA: stdClass Object
+(
+    [num_documento] => 12345678
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 5
+                    [id] => 140
+                    [nombre] => Celu Prueba
+                    [precio] => 1
+                    [stock] => 5
+                )
+
+        )
+
+    [telefono] => 3644121212
+    [nombre] => juancito
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+2025-08-22 00:38:23 - Payload recibido: 
+2025-08-22 00:39:14 - Payload recibido: 
+2025-08-22 00:39:15 - Payload recibido: 
+2025-10-25 14:55:42 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"130656384461"},"date_created":"2025-10-25T12:55:41Z","id":125830304462,"live_mode":true,"type":"payment","user_id":"378702590"}
+Correo enviado con éxito
+2025-10-25 15:10:58 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"131244985124"},"date_created":"2025-10-25T13:10:57Z","id":125736843845,"live_mode":true,"type":"payment","user_id":"378702590"}
+Correo enviado con éxito
+2025-10-25 15:25:50 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"130659009305"},"date_created":"2025-10-25T13:25:50Z","id":125830761202,"live_mode":true,"type":"payment","user_id":"378702590"}
+Correo enviado con éxito
+2025-10-25 15:40:08 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"130660417477"},"date_created":"2025-10-25T13:40:07Z","id":125831042642,"live_mode":true,"type":"payment","user_id":"378702590"}
+Correo enviado con éxito
+2025-10-25 16:19:54 - Payload recibido: {"resource":"https://api.mercadolibre.com/merchant_orders/35016241681","topic":"merchant_order"}
+2025-10-25 16:20:07 - Payload recibido: {"resource":"https://api.mercadolibre.com/merchant_orders/35016241681","topic":"merchant_order"}
+2025-10-25 16:21:10 - Payload recibido: {"resource":"130664884219","topic":"payment"}
+2025-10-25 16:21:10 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"130664884219"},"date_created":"2025-10-25T14:20:07Z","id":125738188267,"live_mode":true,"type":"payment","user_id":"378702590"}
+Venta 130664884219 registrada y stock actualizado con éxito.
+Correo enviado con éxito
+2025-10-26 00:31:45 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"130720593371"},"date_created":"2025-10-25T22:31:43Z","id":125843026686,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 25369156
+    [direccion] => 7 entre 4 y 6
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 149
+                    [imagen] => 1760915391.jpg
+                    [nombre] => Ezviz C6N
+                    [precio] => 1
+                    [stock] => 13
+                )
+
+        )
+
+    [telefono] => 3644702808
+    [nombre] => Graciela Varga
+    [email] => Gracielavarga_76@hotmail.com
+)
+
+Correo de venta enviado con éxito
+2025-11-13 02:08:22 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"133624236060"},"date_created":"2025-11-13T01:08:03Z","id":126349469450,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615413
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 272
+                    [imagen] => 1762995909.jpg
+                    [nombre] => Libro prueba
+                    [precio] => 1
+                    [stock] => 5
+                )
+
+            [1] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 143
+                    [nombre] => Celular prueba
+                    [precio] => 1
+                    [stock] => 7
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías cordeiro
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-11-13 02:11:27 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"133624736672"},"date_created":"2025-11-13T01:11:09Z","id":126252946701,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 2
+                    [id] => 272
+                    [imagen] => 1762995909.jpg
+                    [nombre] => Libro prueba
+                    [precio] => 1
+                    [stock] => 4
+                )
+
+            [1] => stdClass Object
+                (
+                    [cantidad] => 3
+                    [id] => 143
+                    [nombre] => Celular prueba
+                    [precio] => 1
+                    [stock] => 6
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías Nahuel Cordeiro
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito
+2025-11-13 02:15:24 - Payload recibido: {"action":"payment.created","api_version":"v1","data":{"id":"133017013271"},"date_created":"2025-11-13T01:14:04Z","id":126349713750,"live_mode":true,"type":"payment","user_id":"378702590"}
+METADATA: stdClass Object
+(
+    [num_documento] => 43615412
+    [direccion] => Presidencia Roque Saenz Peña
+    [carrito] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [cantidad] => 1
+                    [id] => 143
+                    [nombre] => Celular prueba
+                    [precio] => 1
+                    [stock] => 3
+                )
+
+        )
+
+    [telefono] => 3644565925
+    [nombre] => Jeremías Nahuel Cordeiro
+    [email] => d.19jerecordeiro@gmail.com
+)
+
+Correo de venta enviado con éxito

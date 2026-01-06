@@ -1,0 +1,12 @@
+/conexion.php
+/config.php
+/.env
+
+/vendor
+/node_modules
+
+*.log
+*.cache
+
+.DS_Store
+Thumbs.db
